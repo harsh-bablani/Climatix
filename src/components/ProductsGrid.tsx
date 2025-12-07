@@ -2,7 +2,7 @@ import { useState } from 'react'
 
 const ProductsGrid = () => {
   const openWhatsApp = (productName: string) => {
-    const phoneNumber = '1234567890' // Update with real number
+    const phoneNumber = '918946867383' // +91 89468 67383
     const message = encodeURIComponent(
       `Hello, I am interested in ${productName}. Please provide more information.`
     )
@@ -56,7 +56,6 @@ const ProductsGrid = () => {
     },
   ]
 
-  const [selectedProduct, setSelectedProduct] = useState<number | null>(null)
   const [currentImageIndex, setCurrentImageIndex] = useState<{ [key: number]: number }>({})
 
   const nextImage = (productId: number, totalImages: number) => {

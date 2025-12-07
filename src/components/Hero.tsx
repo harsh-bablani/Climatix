@@ -10,8 +10,7 @@ const Hero = () => {
   }
 
   const openWhatsApp = () => {
-    // Replace with actual WhatsApp number
-    const phoneNumber = '1234567890' // Update with real number
+    const phoneNumber = '918946867383' // +91 89468 67383
     const message = encodeURIComponent('Hello, I am interested in CLIMATIX products.')
     window.open(`https://wa.me/${phoneNumber}?text=${message}`, '_blank')
   }
@@ -44,10 +43,20 @@ const Hero = () => {
         {/* Logo */}
         <div className="mb-8 animate-scale-in">
           <div className="inline-block bg-white/20 backdrop-blur-sm rounded-2xl px-8 py-6 shadow-2xl transform transition-all duration-500 hover:scale-105 hover:bg-white/30">
-            <h1 className="text-5xl md:text-7xl font-bold mb-2 bg-gradient-to-r from-white via-primary-green to-white bg-clip-text text-transparent animate-gradient">
-              CLIMATIX
-            </h1>
-            <div className="h-1 w-24 bg-primary-green mx-auto rounded-full animate-slide-in-up"></div>
+            <img
+              src="/images/logo.png"
+              alt="CLIMATIX Logo"
+              className="h-20 md:h-28 w-auto mx-auto mb-2"
+              onError={(e) => {
+                // Fallback to text logo if image not found
+                const target = e.target as HTMLImageElement
+                target.style.display = 'none'
+                const parent = target.parentElement
+                if (parent) {
+                  parent.innerHTML = '<h1 class="text-5xl md:text-7xl font-bold mb-2 bg-gradient-to-r from-white via-primary-green to-white bg-clip-text text-transparent animate-gradient">CLIMATIX</h1><div class="h-1 w-24 bg-primary-green mx-auto rounded-full animate-slide-in-up"></div>'
+                }
+              }}
+            />
           </div>
         </div>
 

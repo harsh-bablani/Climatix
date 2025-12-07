@@ -33,9 +33,20 @@ const Header = () => {
         <div className="flex items-center justify-between">
           {/* Logo */}
           <Link to="/" className="flex items-center group">
-            <div className="text-2xl font-bold bg-gradient-to-r from-primary-blue to-primary-green bg-clip-text text-transparent transform transition-all duration-300 hover:scale-110 hover:from-primary-green hover:to-primary-blue">
-              CLIMATIX
-            </div>
+            <img
+              src="/images/logo.png"
+              alt="CLIMATIX Logo"
+              className="h-10 w-auto transform transition-all duration-300 hover:scale-110"
+              onError={(e) => {
+                // Fallback to text logo if image not found
+                const target = e.target as HTMLImageElement
+                target.style.display = 'none'
+                const parent = target.parentElement
+                if (parent) {
+                  parent.innerHTML = '<div class="text-2xl font-bold bg-gradient-to-r from-primary-blue to-primary-green bg-clip-text text-transparent transform transition-all duration-300 hover:scale-110 hover:from-primary-green hover:to-primary-blue">CLIMATIX</div>'
+                }
+              }}
+            />
           </Link>
 
           {/* Desktop Navigation */}

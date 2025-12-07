@@ -20,7 +20,7 @@ const Contact = () => {
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault()
     // WhatsApp integration - send form data via WhatsApp
-    const phoneNumber = '1234567890' // Update with real number
+    const phoneNumber = '918946867383' // +91 89468 67383
     const message = encodeURIComponent(
       `New Contact Form Submission:\n\nName: ${formData.name}\nEmail: ${formData.email}\nPhone: ${formData.phone}\nMessage: ${formData.message}`
     )
@@ -38,7 +38,7 @@ const Contact = () => {
   }
 
   const openWhatsApp = () => {
-    const phoneNumber = '1234567890' // Update with real number
+    const phoneNumber = '918946867383' // +91 89468 67383
     const message = encodeURIComponent('Hello, I would like to know more about CLIMATIX products.')
     window.open(`https://wa.me/${phoneNumber}?text=${message}`, '_blank')
   }
@@ -150,9 +150,20 @@ const Contact = () => {
               <div className="bg-white rounded-2xl shadow-xl p-8">
                 {/* Logo */}
                 <div className="mb-8">
-                  <div className="text-3xl font-bold bg-gradient-to-r from-primary-blue to-primary-green bg-clip-text text-transparent mb-4">
-                    CLIMATIX
-                  </div>
+                  <img
+                    src="/images/logo.png"
+                    alt="CLIMATIX Logo"
+                    className="h-12 w-auto mb-4"
+                    onError={(e) => {
+                      // Fallback to text logo if image not found
+                      const target = e.target as HTMLImageElement
+                      target.style.display = 'none'
+                      const parent = target.parentElement
+                      if (parent) {
+                        parent.innerHTML = '<div class="text-3xl font-bold bg-gradient-to-r from-primary-blue to-primary-green bg-clip-text text-transparent mb-4">CLIMATIX</div><p class="text-gray-600 leading-relaxed">Innovating for a Sustainable Future. High-performance home and commercial appliances engineered for efficiency, durability, and sustainability.</p>'
+                      }
+                    }}
+                  />
                   <p className="text-gray-600 leading-relaxed">
                     Innovating for a Sustainable Future. High-performance home
                     and commercial appliances engineered for efficiency,
@@ -211,7 +222,7 @@ const Contact = () => {
 
                     {/* Email */}
                     <a
-                      href="mailto:info@climatix.com"
+                      href="mailto:neeraj.vatwani@climatix.co"
                       className="flex items-center justify-center w-12 h-12 bg-gray-700 hover:bg-gray-800 text-white rounded-lg shadow-lg transform transition-all duration-300 hover:scale-105"
                     >
                       <svg

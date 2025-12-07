@@ -63,8 +63,8 @@ const Footer = () => {
           <div>
             <h3 className="text-lg font-semibold mb-4">Contact</h3>
             <ul className="space-y-2 text-gray-400">
-              <li>Email: info@climatix.com</li>
-              <li>Phone: +1 234 567 8900</li>
+              <li>Email: neeraj.vatwani@climatix.co</li>
+              <li>Phone: +91 89468 67383</li>
             </ul>
           </div>
         </div>
