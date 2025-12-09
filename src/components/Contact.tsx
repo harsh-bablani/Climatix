@@ -20,7 +20,7 @@ const Contact = () => {
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault()
     // WhatsApp integration - send form data via WhatsApp
-    const phoneNumber = '918946867383' // +91 89468 67383
+    const phoneNumber = '260771278844' // +260771278844
     const message = encodeURIComponent(
       `New Contact Form Submission:\n\nName: ${formData.name}\nEmail: ${formData.email}\nPhone: ${formData.phone}\nMessage: ${formData.message}`
     )
@@ -38,7 +38,7 @@ const Contact = () => {
   }
 
   const openWhatsApp = () => {
-    const phoneNumber = '918946867383' // +91 89468 67383
+    const phoneNumber = '260771278844' // +260771278844
     const message = encodeURIComponent('Hello, I would like to know more about CLIMATIX products.')
     window.open(`https://wa.me/${phoneNumber}?text=${message}`, '_blank')
   }

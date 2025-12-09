@@ -10,7 +10,7 @@ const Hero = () => {
   }
 
   const openWhatsApp = () => {
-    const phoneNumber = '918946867383' // +91 89468 67383
+    const phoneNumber = '260771278844' // +260771278844
     const message = encodeURIComponent('Hello, I am interested in CLIMATIX products.')
     window.open(`https://wa.me/${phoneNumber}?text=${message}`, '_blank')
   }

@@ -2,7 +2,7 @@ import { useState } from 'react'
 
 const ProductsGrid = () => {
   const openWhatsApp = (productName: string) => {
-    const phoneNumber = '918946867383' // +91 89468 67383
+    const phoneNumber = '260771278844' // +260771278844
     const message = encodeURIComponent(
       `Hello, I am interested in ${productName}. Please provide more information.`
     )
