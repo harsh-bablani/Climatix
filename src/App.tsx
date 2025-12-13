@@ -13,7 +13,7 @@ function App() {
       <ScrollToTop />
       <div className="min-h-screen bg-white flex flex-col">
         <Header />
-        <main className="flex-grow pt-16">
+        <main className="flex-grow">
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/about" element={<About />} />
